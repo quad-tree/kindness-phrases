@@ -1,0 +1,81 @@
+phrase_key,lang,text,author,tags,contributor,added_at,status
+k0001,en,"Kindness is a language which the deaf can hear and the blind can see.",Mark Twain,classic,seed,2026-06-18,approved
+k0001,es,"La bondad es un idioma que los sordos pueden oír y los ciegos pueden ver.",Mark Twain,classic,seed,2026-06-18,approved
+k0002,en,"No act of kindness, no matter how small, is ever wasted.",Aesop,classic,seed,2026-06-18,approved
+k0002,es,"Ningún acto de bondad, por pequeño que sea, es en vano.",Esopo,classic,seed,2026-06-18,approved
+k0003,en,"Wherever there is a human being, there is an opportunity for a kindness.",Seneca,classic,seed,2026-06-18,approved
+k0003,es,"Donde hay un ser humano, hay una oportunidad para la bondad.",Séneca,classic,seed,2026-06-18,approved
+k0004,en,"You cannot do a kindness too soon, for you never know how soon it will be too late.",Ralph Waldo Emerson,classic,seed,2026-06-18,approved
+k0004,es,"Nunca es demasiado pronto para un acto de bondad, porque nunca sabes cuán pronto será demasiado tarde.",Ralph Waldo Emerson,classic,seed,2026-06-18,approved
+k0005,en,"No one has ever become poor by giving.",Anne Frank,classic;giving,seed,2026-06-18,approved
+k0005,es,"Nadie se ha empobrecido jamás por dar.",Ana Frank,classic;giving,seed,2026-06-18,approved
+k0006,en,"Kindness in words creates confidence. Kindness in thinking creates profoundness. Kindness in giving creates love.",Lao Tzu,classic,seed,2026-06-18,approved
+k0006,es,"La bondad en las palabras crea confianza. La bondad en el pensar crea profundidad. La bondad en el dar crea amor.",Lao Tse,classic,seed,2026-06-18,approved
+k0007,en,"Those who are happiest are those who do the most for others.",Booker T. Washington,classic;wellbeing,seed,2026-06-18,approved
+k0007,es,"Los más felices son quienes más hacen por los demás.",Booker T. Washington,classic;wellbeing,seed,2026-06-18,approved
+k0008,en,"A single act of kindness throws out roots in all directions, and the roots spring up and make new trees.",Amelia Earhart,classic;proliferate,seed,2026-06-18,approved
+k0008,es,"Un solo acto de bondad echa raíces en todas direcciones, y las raíces brotan y forman nuevos árboles.",Amelia Earhart,classic;proliferate,seed,2026-06-18,approved
+k0009,en,"The best portion of a good life is the little, nameless, unremembered acts of kindness and love.",William Wordsworth,classic,seed,2026-06-18,approved
+k0009,es,"La mejor parte de una buena vida son los pequeños actos de bondad y amor, anónimos y olvidados.",William Wordsworth,classic,seed,2026-06-18,approved
+k0010,en,"Three things in human life are important: the first is to be kind; the second is to be kind; and the third is to be kind.",Henry James,classic,seed,2026-06-18,approved
+k0010,es,"Tres cosas importan en la vida humana: la primera, ser amable; la segunda, ser amable; y la tercera, ser amable.",Henry James,classic,seed,2026-06-18,approved
+k0011,en,"Carry out a random act of kindness, with no expectation of reward.",,action,seed,2026-06-18,approved
+k0011,es,"Realiza un acto de bondad al azar, sin esperar recompensa alguna.",,action,seed,2026-06-18,approved
+k0012,en,"Kindness is a verb. Pick it up and use it.",,action;original,seed,2026-06-18,approved
+k0012,es,"La bondad es un verbo. Tómalo y úsalo.",,action;original,seed,2026-06-18,approved
+k0013,en,"Be the reason someone believes in good people.",,original;legitimize,seed,2026-06-18,approved
+k0013,es,"Sé la razón por la que alguien cree en la gente buena.",,original;legitimize,seed,2026-06-18,approved
+k0014,en,"A kind word costs nothing and returns everything.",,original;giving,seed,2026-06-18,approved
+k0014,es,"Una palabra amable no cuesta nada y lo devuelve todo.",,original;giving,seed,2026-06-18,approved
+k0015,en,"Leave people better than you found them.",,original;action,seed,2026-06-18,approved
+k0015,es,"Deja a las personas mejor de como las encontraste.",,original;action,seed,2026-06-18,approved
+k0016,en,"Small acts, repeated daily, reshape a community.",,original;institutionalize,seed,2026-06-18,approved
+k0016,es,"Pequeños actos, repetidos a diario, transforman una comunidad.",,original;institutionalize,seed,2026-06-18,approved
+k0017,en,"Generosity is contagious — start the outbreak.",,original;proliferate,seed,2026-06-18,approved
+k0017,es,"La generosidad es contagiosa: provoca el brote.",,original;proliferate,seed,2026-06-18,approved
+k0018,en,"Help someone with no audience watching.",,original;action,seed,2026-06-18,approved
+k0018,es,"Ayuda a alguien sin que nadie te observe.",,original;action,seed,2026-06-18,approved
+k0019,en,"Kindness given is never lost; it changes hands and grows.",,original;proliferate,seed,2026-06-18,approved
+k0019,es,"La bondad que das nunca se pierde; cambia de manos y crece.",,original;proliferate,seed,2026-06-18,approved
+k0020,en,"Treat strangers like neighbors you haven't met yet.",,original,seed,2026-06-18,approved
+k0020,es,"Trata a los desconocidos como vecinos que aún no conoces.",,original,seed,2026-06-18,approved
+k0021,en,"The smallest light still pushes back the dark.",,original,seed,2026-06-18,approved
+k0021,es,"Hasta la luz más pequeña empuja a la oscuridad.",,original,seed,2026-06-18,approved
+k0022,en,"Compassion is strength wearing a quiet face.",,original;legitimize,seed,2026-06-18,approved
+k0022,es,"La compasión es la fuerza con rostro sereno.",,original;legitimize,seed,2026-06-18,approved
+k0023,en,"Give your time; it is the one thing you can never get back, and the most generous thing to share.",,giving;original,seed,2026-06-18,approved
+k0023,es,"Da tu tiempo; es lo único que nunca recuperarás y lo más generoso que puedes compartir.",,giving;original,seed,2026-06-18,approved
+k0024,en,"Recognition is a gift too: tell people the good you see in them.",,recognize;original,seed,2026-06-18,approved
+k0024,es,"El reconocimiento también es un regalo: dile a la gente el bien que ves en ella.",,recognize;original,seed,2026-06-18,approved
+k0025,en,"Kindness scales: one tool, shared, reaches a thousand hands.",,democratize;original,seed,2026-06-18,approved
+k0025,es,"La bondad escala: una herramienta compartida llega a mil manos.",,democratize;original,seed,2026-06-18,approved
+k0026,en,"Tenderness and kindness are not signs of weakness and despair, but manifestations of strength and resolution.",Kahlil Gibran,classic;legitimize,seed,2026-06-18,approved
+k0026,es,"La ternura y la bondad no son señales de debilidad o desesperanza, sino manifestaciones de fortaleza y determinación.",Kahlil Gibran,classic;legitimize,seed,2026-06-18,approved
+k0027,en,"Do all the good you can, in all the ways you can, for as long as you ever can.",John Wesley,classic;action,seed,2026-06-18,approved
+k0027,es,"Haz todo el bien que puedas, de todas las formas que puedas, durante todo el tiempo que puedas.",John Wesley,classic;action,seed,2026-06-18,approved
+k0028,en,"Kind hearts are the gardens; kind thoughts the roots; kind words the blossoms; kind deeds the fruit.",,classic,seed,2026-06-18,approved
+k0028,es,"Los corazones amables son el jardín; los pensamientos amables, las raíces; las palabras amables, las flores; las buenas obras, el fruto.",,classic,seed,2026-06-18,approved
+k0029,en,"Patience is the quietest form of kindness.",,original,seed,2026-06-18,approved
+k0029,es,"La paciencia es la forma más callada de la bondad.",,original,seed,2026-06-18,approved
+k0030,en,"Listening well is already a gift.",,original,seed,2026-06-18,approved
+k0030,es,"Escuchar bien ya es un regalo.",,original,seed,2026-06-18,approved
+k0031,en,"Build kindness into the foundation, not the decoration.",,institutionalize;original,seed,2026-06-18,approved
+k0031,es,"Construye la bondad en los cimientos, no en la decoración.",,institutionalize;original,seed,2026-06-18,approved
+k0032,en,"What you make easy, people will do; make kindness easy.",,democratize;original,seed,2026-06-18,approved
+k0032,es,"La gente hace lo que le resulta fácil; haz que la bondad sea fácil.",,democratize;original,seed,2026-06-18,approved
+k0033,en,"A community is just kindness, organized.",,original;institutionalize,seed,2026-06-18,approved
+k0033,es,"Una comunidad no es más que bondad, organizada.",,original;institutionalize,seed,2026-06-18,approved
+k0034,en,"Thank the people who never get thanked.",,recognize;original,seed,2026-06-18,approved
+k0034,es,"Agradece a quienes nunca reciben las gracias.",,recognize;original,seed,2026-06-18,approved
+k0035,en,"Hope is kindness pointed at the future.",,original,seed,2026-06-18,approved
+k0035,es,"La esperanza es la bondad apuntando al futuro.",,original,seed,2026-06-18,approved
+k0036,en,"The good you do today may be forgotten tomorrow; do good anyway.",,classic;action,seed,2026-06-18,approved
+k0036,es,"El bien que hagas hoy quizá sea olvidado mañana; hazlo de todos modos.",,classic;action,seed,2026-06-18,approved
+k0037,en,"Share what you know; knowledge given away multiplies.",,democratize;giving,seed,2026-06-18,approved
+k0037,es,"Comparte lo que sabes; el conocimiento que se regala se multiplica.",,democratize;giving,seed,2026-06-18,approved
+k0038,en,"Every kind act is a small vote for the world you want to live in.",,original;legitimize,seed,2026-06-18,approved
+k0038,es,"Cada acto de bondad es un pequeño voto por el mundo en el que quieres vivir.",,original;legitimize,seed,2026-06-18,approved
+k0039,en,"Start where you are, with what you have. It is always enough to begin.",,original;action,seed,2026-06-18,approved
+k0039,es,"Empieza donde estás, con lo que tienes. Siempre es suficiente para comenzar.",,original;action,seed,2026-06-18,approved
+k0040,en,"Kindness is not naive. It is the most practical strength we have.",,legitimize;original,seed,2026-06-18,approved
+k0040,es,"La bondad no es ingenua. Es la fuerza más práctica que tenemos.",,legitimize;original,seed,2026-06-18,approved

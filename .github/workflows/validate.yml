@@ -1,0 +1,17 @@
+name: validate phrases
+
+on:
+  pull_request:
+    paths: ["phrases.csv", "scripts/**", "deno.json"]
+  push:
+    branches: [main]
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: denoland/setup-deno@v2
+        with:
+          deno-version: v2.x
+      - run: deno task validate

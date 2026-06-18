@@ -1,0 +1,12 @@
+{
+  "tasks": {
+    "validate": "deno run --allow-read --allow-net scripts/validate_phrases.ts",
+    "validate:remote": "deno run --allow-net scripts/validate_phrases.ts"
+  },
+  "imports": {
+    "jsr:@std/csv/parse": "jsr:@std/csv@^1.0.6/parse"
+  },
+  "fmt": {
+    "lineWidth": 100
+  }
+}
